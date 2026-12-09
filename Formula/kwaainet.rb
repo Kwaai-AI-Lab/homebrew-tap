@@ -1,25 +1,25 @@
 class Kwaainet < Formula
   desc "kwaainet – KwaaiNet node CLI"
   homepage "https://kwaai.ai"
-  version "0.7.4"
+  version "0.7.5"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/Kwaai-AI-Lab/KwaaiNet/releases/download/v0.7.4/kwaainet-aarch64-apple-darwin.tar.xz"
-      sha256 "ae82eff281df022859763fce670ff47b032d070c627d6c0410b56be338de831e"
+      url "https://github.com/Kwaai-AI-Lab/KwaaiNet/releases/download/v0.7.5/kwaainet-aarch64-apple-darwin.tar.xz"
+      sha256 "d552554b945f4310c42496522a7fd15f5b55efe323322aadb2f190597bd7e8f9"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/Kwaai-AI-Lab/KwaaiNet/releases/download/v0.7.4/kwaainet-x86_64-apple-darwin.tar.xz"
-      sha256 "4663fdee9173a79810ede9e11ea596f576c2947f29a67ee66943cb62facd1b26"
+      url "https://github.com/Kwaai-AI-Lab/KwaaiNet/releases/download/v0.7.5/kwaainet-x86_64-apple-darwin.tar.xz"
+      sha256 "b161c056c82d023c86d46ea4fe04af72627177a9a56ce7d1ef1bd377b4ad2bb2"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/Kwaai-AI-Lab/KwaaiNet/releases/download/v0.7.4/kwaainet-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "b22eff2f38a587501e4c4810e1def357c516d76894b76ca3368dcb4499ffd59c"
+      url "https://github.com/Kwaai-AI-Lab/KwaaiNet/releases/download/v0.7.5/kwaainet-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "f1629d65ff2aada3b490ff41900cb62ecb1d2517bc477cac10722b7374d7d204"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/Kwaai-AI-Lab/KwaaiNet/releases/download/v0.7.4/kwaainet-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "8959a8ff6d9d645bdd69a5736162ca50c70682c1e75da88717ee304d03f179ec"
+      url "https://github.com/Kwaai-AI-Lab/KwaaiNet/releases/download/v0.7.5/kwaainet-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "fb53ea267ba36758e3c2639094220d89e70b48032bf71360189cab201f21e401"
     end
   end
   license "MIT"
