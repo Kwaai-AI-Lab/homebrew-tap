@@ -1,6 +1,6 @@
 class Kwaainet < Formula
   desc "kwaainet – KwaaiNet node CLI"
-  homepage "https://kwaai.ai"
+  homepage "https://kwaai.org"
   version "0.7.6"
   if OS.mac?
     if Hardware::CPU.arm?
